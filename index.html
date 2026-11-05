@@ -12,6 +12,9 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     />
 
+    <!-- Link biar connect JavaScript -->
+
+
     <title>Wellora</title>
   </head>
   <body>
@@ -268,7 +271,21 @@
 
         <!-- 3 CARD -->
          <div class="articles-grid">
-          <!-- Artikel 1 -->
+
+           <main class="daftar-kartu" id="daftar-kartu">
+
+           </main>
+
+           <template id="template">
+            <a class="kartu">
+              <div class="article-img-box">
+                <img class="article-img" src="">
+              </div>
+             <h2 class="judul"></h2>
+             <p class="deskripsi"></p>
+            </a>
+          </template>
+          <!-- Artikel 1
            <div class="article-card">
             <div class="article-img-box">
               <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Pola Makan Sehat Nutrisi" class="article-img" width="600">
@@ -284,15 +301,15 @@
               <p class="article-snippet">
                 Pelajari cara menyeimbangkan porsi karbohidrat, protein, dan serat harian secara bertahap tanpa perlu rasa lapar berlebihan.
               </p>
-              <a href="detail-berita-1.html?id=0" class="article-link">
+              <a href="detail-berita.html?id=1" class="article-link">
                 Baca Selengkapnya
                 <i class="fa-solid fa-arrow-right"></i>
               </a>
             </div>
 
-           </div>
+           </div> -->
 
-            <!-- Artikel 2 -->
+            <!-- Artikel 2
            <div class="article-card">
             <div class="article-img-box">
               <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Pola Makan Sehat Nutrisi" class="article-img" width="600">
@@ -316,7 +333,7 @@
 
            </div>
 
-            <!-- Artikel 3 -->
+             Artikel 3
            <div class="article-card">
             <div class="article-img-box">
               <img src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?q=80&w=2060&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Pola Makan Sehat Nutrisi" class="article-img" width="600">
@@ -338,7 +355,7 @@
               </a>
             </div>
 
-           </div>
+           </div> -->
          </div>
       </section>
 
@@ -454,7 +471,7 @@
     <i class="fa-solid fa-arrow-up"></i>
   </button>
 
-  <script>
+  <script src="wellora.js">
     // setiap kali user melakukan scroll, jalankan fungsi di dalamnya, funsi ini akan dipanggil berulang-ulang selama pengguna melakukan scroll
     window.addEventListener('scroll', function() {
       // getElementByID : Mengambil elemen html yg memiliki ID btnBackToTop
