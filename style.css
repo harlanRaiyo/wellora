@@ -562,92 +562,91 @@ header {
 
   /* card artikel */
 
- .daftar-kartu {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
+   /* card artikel */
 
-    .kartu {
-      border-radius: 8px;
-      padding: 16px;
-      border: 1px solid #ddd;
-    }
-
-    .kartu:hover {
-      background-color: #f5f5f5;
-    }
-
-    .kartu {
-      text-decoration: none;
-      color: inherit;
-    }
-
-.template {
+.articles-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   width: 100%;
   gap: 25px;
+  padding-bottom: 20px;
 }
 
-.kartu {
+.article-card {
   background-color: white;
   border-radius: 24px;
   border: 1px solid #E5E7EB;
   box-shadow: 0 8px 24px rgba(18, 55, 42, 0.04);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
   overflow: hidden;
-  margin-top: 20px;
   
 }
 
-.kartu:hover {
+.article-card:hover {
   transform: translateY(-5px);
   box-shadow: 0 14px 30px rgba(18, 55, 42, 0.08);
 }
 
-  .article-img-box {
-    width: 100%;
-    height: 180px;
-    background-color: #E7F7EE;
-    overflow: hidden;
-  }
+.article-img-box {
+  width: 100%;
+  height: 180px;
+  background-color: #E7F7EE;
+  overflow: hidden;
+}
 
-/* .article-img{
+.article-img{
   width: 100%;
   height: 100%;
   object-fit: cover;
   transition: transform 0.3s ease;
-} */
+}
 
-/* .article-card:hover .article-img{
+.article-card:hover .article-img{
   transform: scale(1.06);
-} */
-/* 
+}
+
 .article-content {
   padding: 15px;
-} */
+}
 
-/* .article-meta{
+.article-meta{
   display: flex;
   justify-content: space-between;
   width: 100%;
   margin-bottom: 5px;
-} */
+}
 
-/* .article-tag{
-  background-color: #edfaf0;
-  color: #03b462;
-  border: 1px solid gainsboro;
+.article-tag{
+  background-color: rgb(227, 255, 240);
+  color: #008947;
+  border: none;
   border-radius: 16px;
-  width: 90px;
+  width: fit-content;
+  padding: 4px 12px;
   height: 30px;
   display: flex;
   justify-content: center;
-  align-content: center;
-  font-size: var(--size-text-desc);
-  font-weight: 700;
-} */
+  align-items: center;
+}
+
+.article-title{
+  margin-bottom: 2px;
+  line-height: 25px;
+  margin-bottom: 5px;
+}
+
+.article-snippet{
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: var(--warna-text-desc);
+  line-height: 1.5;
+  margin-top: 2px;
+}
+
+.article-link{
+  text-decoration: none;
+  color: #2EAD70;
+}
 
 .judul{
   margin-top: 12px;
